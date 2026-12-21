@@ -1,8 +1,8 @@
 # shiiman-google プラグイン用
 google-api-python-client==2.204.1
-google-auth==2.63.5
+google-auth==2.63.7
 google-auth-oauthlib==1.5.0
 google-auth-httplib2==0.4.4
 
 # shiiman-slack プラグイン用
-slack-sdk==3.51.0
+slack-sdk==3.53.0
